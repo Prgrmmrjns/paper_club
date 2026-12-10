@@ -1,0 +1,16 @@
+# The Biomedical AI Paper Club
+
+Code, notebooks, and local setups accompanying **The Biomedical AI Paper Club** — deep-dive breakdowns of biomedical AI & foundation model papers, with practical workflows you can run on your own machine.
+
+- **Blog & write-ups:** [jonaswolber.dev](https://jonaswolber.dev)
+- **Author:** Jonas Wolber
+
+## Episodes
+
+| # | Episode | Folder | Highlights |
+| :-: | :--- | :--- | :--- |
+| **02** | **CellGemma: Running Google DeepMind's Virtual Cell Model Locally via Ollama** | [`episodes/cellgemma/`](./episodes/cellgemma) | Token-preserving Q8_0 `Modelfile`, Stage 1 (Ollama) + Stage 2 (`ExpressionDecoder` MLP), 3 researcher workflows (drug screen, CRISPR KD, dose-response sweep) |
+
+## License
+
+Code and notebooks in this repository are released under the [MIT License](./LICENSE). Underlying model weights (e.g., `google/cellgemma-e4b`, Apache 2.0) remain subject to their respective upstream licenses.

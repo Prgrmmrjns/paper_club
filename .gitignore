@@ -1,0 +1,16 @@
+# Default-deny allowlist: ignore all local studio files, takes, videos,
+# secrets (.env), music, and scripts unless explicitly allowlisted below.
+*
+
+# Top-level public files
+!.gitignore
+!README.md
+!LICENSE
+
+# Episode folders (allow directory traversal, then allowlist specific files)
+!episodes/
+!episodes/cellgemma/
+!episodes/cellgemma/README.md
+!episodes/cellgemma/Modelfile
+!episodes/cellgemma/requirements.txt
+!episodes/cellgemma/cellgemma_ollama_quickstart.ipynb
