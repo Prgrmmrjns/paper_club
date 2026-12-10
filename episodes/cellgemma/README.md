@@ -2,6 +2,8 @@
 
 Run **Google DeepMind's CellGemma (`google/cellgemma-e4b`, Apache 2.0)** 100% locally on your own laptop via **Ollama**, complete with the **Stage 2 `ExpressionDecoder` MLP** and three ready-to-run researcher workflows.
 
+> **Watch the companion episode:** [DeepMind's CellGemma Explained + Local Ollama Setup (18:41)](https://youtu.be/YO8RwS0iLxE) · [60-second Short](https://youtube.com/shorts/HgQfeOJ4pxI) · [Written Guide](https://jonaswolber.dev/blog/cellgemma-local-ollama-tutorial)
+
 ## How CellGemma Works (Two-Stage Pipeline)
 
 CellGemma is **not** a conversational chatbot — it is a two-stage residual perturbation model:
@@ -42,6 +44,8 @@ jupyter notebook cellgemma_ollama_quickstart.ipynb
 3. **Single-Cell Dose-Response Sweep (`tahoe`)** — Sweeps Panobinostat across `0.05`, `0.5`, and `5.0 uM` on the same control cell and plots gene-level dose-response trajectories.
 
 ## Links
+- **YouTube Episode (18:41):** [DeepMind's CellGemma Explained + Local Ollama Setup](https://youtu.be/YO8RwS0iLxE)
+- **YouTube Short (0:59):** [Asking Gemma 4 to Kill Cancer](https://youtube.com/shorts/HgQfeOJ4pxI)
 - **Full Blog Post:** [jonaswolber.dev/blog/cellgemma-local-ollama-tutorial](https://jonaswolber.dev/blog/cellgemma-local-ollama-tutorial)
 - **Official Model Weights & Decoders:** [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b)
 - **Token-Preserving GGUF:** [galinilin/cellgemma-e4b-GGUF](https://huggingface.co/galinilin/cellgemma-e4b-GGUF)
