@@ -14,3 +14,7 @@
 !episodes/cellgemma/Modelfile
 !episodes/cellgemma/requirements.txt
 !episodes/cellgemma/cellgemma_ollama_quickstart.ipynb
+!episodes/openscientist/
+!episodes/openscientist/README.md
+!episodes/threads/
+!episodes/threads/README.md
