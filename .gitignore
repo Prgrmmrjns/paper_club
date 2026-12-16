@@ -14,6 +14,8 @@
 !episodes/cellgemma/Modelfile
 !episodes/cellgemma/requirements.txt
 !episodes/cellgemma/cellgemma_ollama_quickstart.ipynb
+!episodes/counterfactual-jepa/
+!episodes/counterfactual-jepa/README.md
 !episodes/openscientist/
 !episodes/openscientist/README.md
 !episodes/threads/
