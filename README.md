@@ -16,8 +16,6 @@ Code, notebooks, and companion notes for **The Biomedical AI Paper Club** — cr
 | **02** | **CellGemma: Running Google DeepMind's Virtual Cell Model Locally via Ollama** | [Full (18:41)](https://youtu.be/YO8RwS0iLxE) · [Short](https://youtube.com/shorts/HgQfeOJ4pxI) | [`episodes/cellgemma/`](./episodes/cellgemma) | Token-preserving Q8_0 `Modelfile`, Stage 1 (Ollama) + Stage 2 (`ExpressionDecoder` MLP), 3 researcher workflows (drug screen, CRISPR KD, dose-response sweep) |
 | **01** | **Can AI Learn Cancer Without Human Labels? (THREADS)** | [Full (7:22)](https://youtu.be/We5UsttvvXo) · [Short](https://youtube.com/shorts/sc_fzKMn5do) | [`episodes/threads/`](./episodes/threads) | *Nature Cancer* 2026 · Multimodal pathology foundation model trained on 47,000+ slides paired with RNA & DNA |
 
-> **Up next (Ep. 05):** **aiDIVA** (*npj Genomic Medicine* 2026) — hybrid ML + clinical rules + local LLMs for rare-disease genome diagnostics.
-
 ## Built With Paper Booth
 
 Every episode is scripted, animated in Manim, recorded slide-by-slide in the Antigravity side pane, and auto-synced with local Whisper + FFmpeg using **[Paper Booth](https://github.com/Prgrmmrjns/paper-booth)**.
