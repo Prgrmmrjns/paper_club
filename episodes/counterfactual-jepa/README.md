@@ -1,4 +1,4 @@
-# Ep. 04 · LLMs vs. World Models: Which AI Will Actually Treat Patients?
+# Ep. 04 · Yann LeCun's JEPA Explained: Why LLMs Can't Fix Medicine
 
 > **Watch:** [Full Episode (9:38)](https://youtu.be/MgtP8dwmtx0)
 
